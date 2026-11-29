@@ -21,6 +21,7 @@ int main(void) {
     // Проверка корректности времени
     if (hour < 0 || hour > 23) {
         printf("Ошибка! Введите время от 0 до 23.\n");
+        return 0;
     } else {
         printGreeting(hour);
     }
