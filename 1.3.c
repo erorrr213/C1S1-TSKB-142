@@ -21,15 +21,13 @@ double calculateResistance(const double R1, const double R2, const double R3);
  * @return 0 при успешном завершении
  */
 int main(void) {
-    double R1 = 0.0;
-    double R2 = 0.0;
-    double R3 = 0.0;
+    double R1 = getResistance(1);
+    double R2 = getResistance(2);
+    double R3 = getResistance(3);
     double R = 0.0;
 
-    // Ввод сопротивлений
-    R1 = getResistance(1);
-    R2 = getResistance(2);
-    R3 = getResistance(3);
+
+    
 
     // Расчет общего сопротивления
     R = calculateResistance(R1, R2, R3);
